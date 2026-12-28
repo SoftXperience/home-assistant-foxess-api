@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "api_key": "API-Schlüssel",
+          "serial": "Seriennummer des Wechselrichters"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen oder Seriennummer des Wechselrichters ungültig",
+      "invalid_auth": "Ungültige Zugangsdaten",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "abort": {
+      "already_configured": "Diese Wechselrichter-Seriennummer ist bereits eingerichtet"
+    }
+  }
+}
